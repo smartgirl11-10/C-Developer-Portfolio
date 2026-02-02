@@ -1,1 +1,45 @@
 # C-Developer-Portfolio
+This repository contains projects completed. The projects showcase my understanding of C# programming, object-oriented design, and web application development using ASP.NET MVC and Entity Framework. Projects
+
+Car Insurance Quote App
+Description: A web application that calculates insurance quotes based on user input (age, car details, driving history).
+
+Key Features:
+
+MVC architecture with ASP.NET Core
+
+Form validation and dynamic quote calculation
+
+CRUD operations using Entity Framework Code-First https://github.com/smartgirl11-10/CarInsurance.Models.git Bootstrap for responsive UI
+
+Student Management System (Code-First)
+Description: Console application to manage student data using a Code-First approach with Entity Framework.
+
+Key Features:
+
+Database creation from C# classes
+
+Add, update, and list student information
+
+LINQ queries for data retrieval https://github.com/smartgirl11-10/-Code-First.git
+
+Blackjack Game (LINQ Practice)
+Description: Console-based blackjack game using LINQ for score calculation and game logic. https://github.com/smartgirl11-10/C-Development-Portfolio.git
+
+Key Features:
+
+Advanced use of LINQ queries
+
+Handling multiple players and dynamic scoring
+
+Clean and modular code design
+
+Technical Skills Gained
+
+Languages & Frameworks: C#, ASP.NET Core, Entity Framework
+
+Database: SQL Server, Code-First Migrations
+
+Web Development: HTML, CSS, Bootstrap, MVC pattern
+
+Other Skills: Git & GitHub version control, LINQ, problem-solving, debugging.
